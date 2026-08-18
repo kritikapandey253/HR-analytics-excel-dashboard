@@ -90,5 +90,5 @@ Dashboard Design · HR / People Analytics · Attrition Analysis · KPI Reporting
 
 ## Author
 
-**Jayesh** – Data Analyst
-[LinkedIn](https://www.linkedin.com/in/jayesh-s-5566b9220/) · [Portfolio](https://jayesh-analytics.github.io/)
+**kritika** – HR Analyst
+[LinkedIn](www.linkedin.com/in/kritika-pandey-25b387420/) · [Portfolio](/)
