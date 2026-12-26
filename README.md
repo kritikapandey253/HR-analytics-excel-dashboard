@@ -1,5 +1,7 @@
 # HR Analytics Dashboard (Microsoft Excel)
 
+**[▶ Open the live dashboard](https://kritikapandey253.github.io/HR-analytics-excel-dashboard/)**
+
 An interactive **HR Analytics Dashboard** built entirely in Microsoft Excel that turns a raw employee master-data sheet (171 employee records) into a single-screen, filterable view of headcount, attrition, diversity, job levels, tenure stability and manager-wise span of control.
 
 > Built for HR / People Analytics use cases: monitoring workforce health, attrition trends and organisational structure without any BI licence — pure Excel.
