@@ -1,6 +1,10 @@
 # HR Analytics Dashboard (Microsoft Excel)
 
+[![GitHub stars](https://img.shields.io/github/stars/kritikapandey253/HR-analytics-excel-dashboard?style=social)](https://github.com/kritikapandey253/HR-analytics-excel-dashboard/stargazers)
+
 **[▶ Open the live dashboard](https://kritikapandey253.github.io/HR-analytics-excel-dashboard/)**
+
+[![Live dashboard preview](assets/live-dashboard.png)](https://kritikapandey253.github.io/HR-analytics-excel-dashboard/)
 
 An interactive **HR Analytics Dashboard** built entirely in Microsoft Excel that turns a raw employee master-data sheet (171 employee records) into a single-screen, filterable view of headcount, attrition, diversity, job levels, tenure stability and manager-wise span of control.
 
@@ -123,6 +127,10 @@ Dashboard Design · HR / People Analytics · Attrition Analysis · KPI Reporting
 - A learning and portfolio project on 171 employee records
 - The workbook needs Excel 2016 or later, or Microsoft 365
 - Figures change only when the data is refreshed
+
+---
+
+**⭐ If you find this project useful, please give it a star.**
 
 ---
 
